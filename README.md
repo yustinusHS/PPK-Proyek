@@ -52,7 +52,7 @@ Node.js/npm sudah terpasang sebelum memulai.
 - Clone the repository
 
 ```powershell
-git clone https://github.com/uusrajaminyak/PPK-Proyek.git
+git clone https://github.com/yustinusHS/PPK-Proyek.git
 cd PPK-Proyek
 ```
 
